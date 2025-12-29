@@ -1,0 +1,16 @@
+body{
+    background-color: aliceblue;
+}
+h1{
+    text-align: center;
+    color: #00008b;
+    text-shadow: 2px 2px 2px black;
+    
+}
+.todo-container{
+    border: 2px solid black;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+    background-color: white;
+}
